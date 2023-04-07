@@ -1,4 +1,5 @@
-# Le code du store Svelte. 
+# Le [code](/Multi-commerces/smui-sveltekit/tree/feature/master/src/lib/apiStore.ts) du store Svelte. 
+
 Voici une explication des différentes parties du code :
 
 L'importation de writable et type Writable depuis 'svelte/store' permet d'utiliser un store Svelte en écriture.
